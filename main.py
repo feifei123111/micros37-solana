@@ -28,6 +28,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 import makefun_bars
 
 HISTORY = {}
+MAX_HELD = 2  # hard cap: never lean into more than two trends at once
 TARGET_BPS = 1800
 DEAD_BAND_BPS = 800
 REBALANCE_EVERY = 4
